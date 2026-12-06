@@ -201,4 +201,4 @@ Update this document when:
 - A new coverage run produces updated country, location, or sensor counts.
 - The ingestion scope changes beyond the current African OpenAQ source.
 
-Always distinguish between par
+Always distinguish between p
