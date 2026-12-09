@@ -199,4 +199,3 @@ Update this document when:
 - A new extraction reveals additional parameter names.
 - The distinct parameter inventory or units change.
 - A new coverage run produces updated country, location, or sensor counts.
-- 
