@@ -198,4 +198,4 @@ Update this document when:
 
 - A new extraction reveals additional parameter names.
 - The distinct parameter inventory or units change.
-- A new covera
+- A new co
