@@ -197,4 +197,4 @@ This will allow Asaase Sense to describe its actual source coverage at a particu
 Update this document when:
 
 - A new extraction reveals additional parameter names.
-- The distinct parameter inv
+- The distinct parameter
