@@ -192,5 +192,5 @@ This will allow Asaase Sense to describe its actual source coverage at a particu
 
 ---
 
-## 10. Documentation maintenance
+## 10. Documentation maintenan
 
