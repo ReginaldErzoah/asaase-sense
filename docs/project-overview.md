@@ -58,4 +58,4 @@ Still to be developed:
 
 ## Why this project matters
 
-Asaase Sense is also a practical learning project for Data Engineering and DataOps. It provides an opportunity to work with a real external data source and address real practical engineering problems.
+Asaase Sense is also a practical learning project for Data Engineering and DataOps. It provides an opportunity to work with a real external data source and address real and practical engineering problems.
